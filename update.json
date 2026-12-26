@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.0/AnswerFlow.apk",
-  "notes": "1. 修复设置页 API 剩余额度一直显示“加载中…”的问题；2. API 剩余额度移到账号页（仅总管理员可见）并自动刷新",
+  "version": "1.10.1",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.1/AnswerFlow.apk",
+  "notes": "1. 更新包下载到 Download/AnswerFlow 文件夹；2. 检测更新时若已下载最新安装包，提供“直接安装”和“重新下载”；3. 下载前和安装后都会删除旧安装包；4. 总管理员账号页的“当前额度”显示为 API 剩余额度",
   "forced": false,
-  "sha256": "7713398f1d21ce516ab4641dda3fc4770a8abb24c6b364fc85984be642832738",
-  "sig": "28c04d9bb389aa21cda8ef43f4a46dc85be61c6c39f46320ca8072d9e726f617"
+  "sha256": "fe5d2d334646e32dac898757770496f75d67b3034f1fa8733a7ed46ed49a1315",
+  "sig": "41145783a2e078d156163ff95407fa49251272d43531db377ece15a05fa300c8"
 }

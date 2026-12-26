@@ -1,1 +1,8 @@
-{"version":"1.8.5","apkUrl":"https://github.com/tieyazida/answerflow/releases/download/v1.8.5/AnswerFlow.apk","notes":"1. 修复首页右侧状态打勾不显示的问题；2. 重新设计软件图标（渐变绿底+白色对话框+绿色对勾+星芒）","forced":false,"sha256":"7742246b600b4f7b4f74d9e25f014eaef9a1ea2ba6e12919e5e44b810bb2d91f","sig":"09588173eb8bd321dfd3f9b751ff9a788ddc164b90118778ce86c7828924f494"}
+{
+  "version": "1.9.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.0/AnswerFlow.apk",
+  "notes": "1. 新图标（卡片+对勾，青绿蓝渐变配色）\n2. 余额面板流光彩色+漂浮颗粒；无限额度（总管理员）面板同样流光\n3. 计费改为：本次 API 消耗 × 消耗倍率，自动扣费，不再需要固定单次价格\n4. 账号页新增“上次搜索消耗”，显示 API 消耗、倍率与实扣金额",
+  "forced": false,
+  "sha256": "22270934cd2da3a0a9ae22cf2498bf0fa986e20fb39e5cc8787a41e3bbc9bff6",
+  "sig": "40beeb89117d709e31b87bccceeae76272bdbf412a0b7d023ac5e596b23f5179"
+}

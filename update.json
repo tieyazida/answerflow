@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.0/AnswerFlow.apk",
-  "notes": "1. 新图标（卡片+对勾，青绿蓝渐变配色）\n2. 余额面板流光彩色+漂浮颗粒；无限额度（总管理员）面板同样流光\n3. 计费改为：本次 API 消耗 × 消耗倍率，自动扣费，不再需要固定单次价格\n4. 账号页新增“上次搜索消耗”，显示 API 消耗、倍率与实扣金额",
+  "version": "1.9.2",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.2/AnswerFlow.apk",
+  "notes": "1. 图标按设计稿9调整：蓝紫渐变底、波浪线、白色对勾缩小\n2. 账号页余额/额度面板缩小高度，不再占满屏幕\n3. 计费：本次 API 消耗 × 消耗倍率 自动扣费；上次搜索消耗记录",
   "forced": false,
-  "sha256": "22270934cd2da3a0a9ae22cf2498bf0fa986e20fb39e5cc8787a41e3bbc9bff6",
-  "sig": "40beeb89117d709e31b87bccceeae76272bdbf412a0b7d023ac5e596b23f5179"
+  "sha256": "0d7d1b87ad811cf335fc64dfc7e0a7eb3eb14e55e6a55657faac206a8c7d9a49",
+  "sig": "3b9936cf991f1842a6576b5f88042e5840605ac08ac7c0e893545e49d04ccc83"
 }

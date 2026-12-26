@@ -1,8 +1,8 @@
 {
-  "version": "1.9.3",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.3/AnswerFlow.apk",
-  "notes": "1. 账号管理移除“默认单次搜索价格”按钮\n2. 移除账号页“上次搜索消耗”行、会员弹窗中多余的“API 消耗”行\n3. 计费保持：本次 API 消耗 × 消耗倍率 自动扣费",
+  "version": "1.9.5",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.5/AnswerFlow.apk",
+  "notes": "1. 修复更新下载到旧版本/缓存的问题：下载后校验 SHA-256，不匹配自动换线路；镜像地址加时间戳绕过缓存\n2. 更新清单请求改为并发线路，弹窗更快出现\n3. versionCode 递增（2），便于系统识别为更新",
   "forced": false,
-  "sha256": "193d33e2fdb40f98d35807cce391731e4e47c1d21eb07cd536d660f2f6a236cd",
-  "sig": "8f48b37eb986f8f8af0995f8b7bc37ae69c96f52b5061417717a00b313421b50"
+  "sha256": "33347494ccfc47c9c9443fbdcc11c3edc97a103049af7b610b9adaf56424035d",
+  "sig": "a4a66e42c898d80d94f59638e007fb4fe87cfde5d8054ce2311d3013d5862bf4"
 }

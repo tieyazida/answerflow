@@ -1,8 +1,8 @@
 {
-  "version": "1.9.8",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.8/AnswerFlow.apk",
-  "notes": "修复更新安装流程：安装前先校验新旧版本签名，若签名不一致会明确提示并引导卸载旧版后重装；允许安装未知应用授权后返回 App 会自动继续安装",
+  "version": "1.9.9",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.9/AnswerFlow.apk",
+  "notes": "1. 移除登录页的注册入口（不允许自行注册账号）；2. 总管理员账号不受余额限制，可直接使用搜索",
   "forced": false,
-  "sha256": "e03df71b670a4e1da058d87adfa46a68d21cfe9d7049adbfd4f8053dfc051664",
-  "sig": "ed0ece13905a2c48ee227b6d7726a6bdcb5782bcad587e807ce2f91ca08647b8"
+  "sha256": "246e0ff2f1e6ecb387cf200e13e0d1b28e8f1208f006a980a6417958b16742d7",
+  "sig": "9d0a330c644047f009c5979d4dc2f0c9182210debdadf95f88648f6b9c6fdd2a"
 }

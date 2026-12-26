@@ -1,1 +1,8 @@
-{"version":"1.7.1","apkUrl":"https://github.com/tieyazida/answerflow/releases/download/v1.7.1/AnswerFlow.apk","notes":"修复安装后出现两个图标的问题（只保留登录页入口）","forced":false,"sha256":"a22e832087fb8cdd3ac6b41be97356f6cfd5277aaaf02a9141e7370b87c51e2f","sig":"12ecfea3a41464745683a3867e75f5e070f6196bcdc1521aa0baf2400954b687"}
+{
+  "version": "1.8.1",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.8.1/AnswerFlow.apk",
+  "notes": "新增使用手册；识别失败显示专用失败图标；新应用图标居中匀称；总管理员可查看 API 剩余额度；显示每次搜索的 API 消耗。",
+  "forced": false,
+  "sha256": "d22d09f992430a1109b679f5f1bcf2b8f326c78dd420043dd40f93723778ae5b",
+  "sig": "530125428a3fa12a5397d788b8457156ee9519324158e2697b74162ff5d997d9"
+}

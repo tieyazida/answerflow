@@ -1,8 +1,8 @@
 {
-  "version": "1.9.9",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.9/AnswerFlow.apk",
-  "notes": "1. 移除登录页的注册入口（不允许自行注册账号）；2. 总管理员账号不受余额限制，可直接使用搜索",
+  "version": "1.10.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.0/AnswerFlow.apk",
+  "notes": "1. 修复设置页 API 剩余额度一直显示“加载中…”的问题；2. API 剩余额度移到账号页（仅总管理员可见）并自动刷新",
   "forced": false,
-  "sha256": "246e0ff2f1e6ecb387cf200e13e0d1b28e8f1208f006a980a6417958b16742d7",
-  "sig": "9d0a330c644047f009c5979d4dc2f0c9182210debdadf95f88648f6b9c6fdd2a"
+  "sha256": "7713398f1d21ce516ab4641dda3fc4770a8abb24c6b364fc85984be642832738",
+  "sig": "28c04d9bb389aa21cda8ef43f4a46dc85be61c6c39f46320ca8072d9e726f617"
 }

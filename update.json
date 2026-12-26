@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.8.1/AnswerFlow.apk",
-  "notes": "新增使用手册；识别失败显示专用失败图标；新应用图标居中匀称；总管理员可查看 API 剩余额度；显示每次搜索的 API 消耗。",
+  "version": "1.8.2",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.8.2/AnswerFlow.apk",
+  "notes": "余额页面改为大面板显示并滚动动画；总管理员可设置默认单次搜索价格（会员按题扣费）；退出登录保留账号密码；使用手册；识别失败图标；首页状态行动画；API 额度查看。",
   "forced": false,
-  "sha256": "d22d09f992430a1109b679f5f1bcf2b8f326c78dd420043dd40f93723778ae5b",
-  "sig": "530125428a3fa12a5397d788b8457156ee9519324158e2697b74162ff5d997d9"
+  "sha256": "f68638a2a7fb026919717f9b0f18d8f2f3376595f13b627eac35a667e5783bd3",
+  "sig": "536bf200bbe9485258571967437d65d0f7812253b8ec1dd5c8fb209ce93718c5"
 }

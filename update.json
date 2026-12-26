@@ -1,8 +1,8 @@
 {
-  "version": "1.10.2",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.2/AnswerFlow.apk",
-  "notes": "1. 总管理员账号页的“可分配额度”面板恢复显示 ∞（流光），API 剩余额度单独显示在账号信息中；2. 更新包下载到 Download/AnswerFlow 文件夹，已下载最新安装包时提供“直接安装”和“重新下载”；3. 下载前和安装后都会删除旧安装包",
+  "version": "1.10.3",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.3/AnswerFlow.apk",
+  "notes": "1. 修复安装包损坏：调起系统安装器时先把安装包复制到应用私有目录，不再在安装器读取前删除；2. 安装成功（版本变化）后才清理 Download/AnswerFlow 中的旧安装包",
   "forced": false,
-  "sha256": "19a13a9842260def926ac930b6f366c9e90c55b31e3c42e4e4010678064c2f2f",
-  "sig": "3315a5a12a45934c656a9cb6a821f0d34b459058894769a43ad313d530fbf1d8"
+  "sha256": "0d0a0ba16180842f05f623a73a944ace35c57cd5dc408874af92cd3cd7bfda4f",
+  "sig": "88ffefb06e3504798deffe7ee32fd687df011ac8a8bbf6d966c2ef525de9d3c8"
 }

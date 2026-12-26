@@ -1,8 +1,8 @@
 {
-  "version": "1.9.7",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.7/AnswerFlow.apk",
-  "notes": "修复更新安装流程：\n1. 安装前先校验新旧版本签名，若签名不一致会明确提示并引导卸载旧版后重装（不再只显示“无法安装”）\n2. 允许安装未知应用授权后返回 App 会自动继续安装，无需再点一次更新",
+  "version": "1.9.8",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.9.8/AnswerFlow.apk",
+  "notes": "修复更新安装流程：安装前先校验新旧版本签名，若签名不一致会明确提示并引导卸载旧版后重装；允许安装未知应用授权后返回 App 会自动继续安装",
   "forced": false,
-  "sha256": "cdc619ae6b86f46225313dfac2bbba1c5a995b14ce21ad38f0ad1c737f214bf7",
-  "sig": "81a881c7bbf35c7f3747811e6dffa2fc8b32303d710ffc1dbdf8eb61ffe5f145"
+  "sha256": "e03df71b670a4e1da058d87adfa46a68d21cfe9d7049adbfd4f8053dfc051664",
+  "sig": "ed0ece13905a2c48ee227b6d7726a6bdcb5782bcad587e807ce2f91ca08647b8"
 }

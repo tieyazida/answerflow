@@ -1,0 +1,1 @@
+{"version":"1.7.0","apkUrl":"https://github.com/tieyazida/answerflow/releases/download/v1.7.0/AnswerFlow.apk","notes":"更新检测并发读取直连与镜像清单；更新包并行测速后按速度下载并保留直连兜底","forced":false,"sha256":"08c954bc9808e753e7e5d8f132fd41ade21acc65e0242476aaee4ad8eced61de","sig":"07147122ef887af59cad5697bb6860d5b691109972b19503bfa95325a0755d6f"}

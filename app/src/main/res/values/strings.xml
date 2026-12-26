@@ -1,5 +1,0 @@
-<resources>
-    <string name="app_name">AnswerFlow</string>
-    <string name="service_label">AnswerFlow Gesture Assistant</string>
-    <string name="accessibility_desc">读取当前屏幕文字，并在屏幕边缘显示手势悬浮条与状态光标。仅在你主动触发手势时读取。</string>
-</resources>

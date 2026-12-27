@@ -1,8 +1,8 @@
 {
-  "version": "1.10.3",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.10.3/AnswerFlow.apk",
-  "notes": "1. 修复安装包损坏：调起系统安装器时先把安装包复制到应用私有目录，不再在安装器读取前删除；2. 安装成功（版本变化）后才清理 Download/AnswerFlow 中的旧安装包",
+  "version": "1.11.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.0/AnswerFlow.apk",
+  "notes": "1. 修复有题目却显示“没有剩余题目”的问题；2. 没有剩余题目时不扣费；3. 管理员操作面板改为输入框直接修改 + 加号/减号弹窗确认；4. 总管理员余额显示为 API 剩余额度",
   "forced": false,
-  "sha256": "0d0a0ba16180842f05f623a73a944ace35c57cd5dc408874af92cd3cd7bfda4f",
-  "sig": "88ffefb06e3504798deffe7ee32fd687df011ac8a8bbf6d966c2ef525de9d3c8"
+  "sha256": "5b8fb862aca8748ebe67b59eeaab36234983d1e4b42dbb8206189f96c10649de",
+  "sig": "42ebd83235ba8d1d45abf08a1d6ba83d43567d3e53679a982888c59b6f0cbc90"
 }

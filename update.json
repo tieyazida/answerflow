@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.12.0/AnswerFlow.apk",
-  "notes": "1. 新增“网页答题”：内置浏览器打开学习通等考试页面，自动提取当前题目、调用服务器解题并自动点选/填入答案；2. 首页新增网页答题入口",
+  "version": "1.13.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.13.0/AnswerFlow.apk",
+  "notes": "1. 新增 VPN 抓包识别：在手机使用学习通等 App 时自动抓取网络请求返回的网页；2. 自动提取题目并调用服务器解题，答案通过悬浮窗和通知显示；3. 移除内置网页答题入口",
   "forced": false,
-  "sha256": "ccd1a400d2fb1315e1c56c6c7789029acd0ec6c40b8c6b192a4e9dcefe07301a",
-  "sig": "c1d5662d282dfaf27f514246c5372440b5a21560027a9b0380f87c776fad4a10"
+  "sha256": "7d5ad31740406a0fd0da58f21c4f49ce9f0624b02453110cee641c52d6816fcb",
+  "sig": "008c30456b9563fb5f69fb19d6c5541be96e8c145f2de6652470591605ea9460"
 }

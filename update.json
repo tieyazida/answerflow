@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.13.0/AnswerFlow.apk",
-  "notes": "1. 新增 VPN 抓包识别：在手机使用学习通等 App 时自动抓取网络请求返回的网页；2. 自动提取题目并调用服务器解题，答案通过悬浮窗和通知显示；3. 移除内置网页答题入口",
+  "version": "1.13.1",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.13.1/AnswerFlow.apk",
+  "notes": "1. 抓包识别流程优化：首次使用依次申请悬浮窗权限、VPN 权限，并自动导出 CA 证书到 Download/AnswerFlow/ca.crt；2. 使用学习通等 App 时自动抓取网页请求并识别题目，答案通过悬浮窗和通知显示",
   "forced": false,
-  "sha256": "7d5ad31740406a0fd0da58f21c4f49ce9f0624b02453110cee641c52d6816fcb",
-  "sig": "008c30456b9563fb5f69fb19d6c5541be96e8c145f2de6652470591605ea9460"
+  "sha256": "329118ad3144b32c8c25ade93c625e5c79471f9db307614d8aa53f8f79037469",
+  "sig": "b8555a03140d4badd961d8322a58dcebf398095a232890566ba1d1396e0a55eb"
 }

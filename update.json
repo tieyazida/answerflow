@@ -1,8 +1,8 @@
 {
-  "version": "1.15.1",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.1/AnswerFlow.apk",
-  "notes": "1. 网页答题自动答题优化：自动循环识别→作答→下一题，使用整页文本兜底；2. 首页新增网页答题入口",
+  "version": "1.15.2",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.2/AnswerFlow.apk",
+  "notes": "1. 网页答题增强：识别题型（单选/多选/判断/填空/简答/论述/计算/程序）、子题文本和输入框；2. 下一题按钮文本兜底",
   "forced": false,
-  "sha256": "b4a32823c245d7140346c8a55fd7a331e06d2bb4b9523bfcd72cbb93e799690f",
-  "sig": "a8ba5be92ac6c776c553a7a781d3a35a9ea488102c93ad1cd1d688648945d455"
+  "sha256": "d13be9cce21c8d23c84e11de78a189ed29c4afa8681a33fa45f8b286624641a6",
+  "sig": "17f18416f7241159dbbc05ebacc87051aed9ccfa524a8904b402c76d39d1df95"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.11.1",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.1/AnswerFlow.apk",
-  "notes": "1. 运行日志改为彩色显示（蓝色=搜索日志，绿色=输出答案，红色=失败）；2. 日志增加请求长度/模型/解析结果；3. 日志读取改为末尾 6000 字节",
+  "version": "1.11.2",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.2/AnswerFlow.apk",
+  "notes": "1. 修复页面文本只读到导航按钮（如“上一题/下一题/返回”）时被当作题目发给模型导致显示没有题目；2. 文本无题目特征或模型判定无题目时自动改用截屏识别",
   "forced": false,
-  "sha256": "d99b7c9ab31fab39edabb397387378e275d215610687ce218d31d03c2a401784",
-  "sig": "b03fa5b89be6d6ac32ca64f409d2432f84b7be9a65f50a7ad46512ebc447c748"
+  "sha256": "05c336cd67cc17dcf5e29445b6771f68ace3fa5319c37a98846c603631837d42",
+  "sig": "c57065e5e25940fba86db2293bc3f55c01a32b7a1db6a204cf68aeefe7f2edaf"
 }

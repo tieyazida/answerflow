@@ -1,8 +1,8 @@
 {
-  "version": "1.11.2",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.2/AnswerFlow.apk",
-  "notes": "1. 修复页面文本只读到导航按钮（如“上一题/下一题/返回”）时被当作题目发给模型导致显示没有题目；2. 文本无题目特征或模型判定无题目时自动改用截屏识别",
+  "version": "1.11.3",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.3/AnswerFlow.apk",
+  "notes": "恢复文本识别：不再在识别不到题目关键词或模型返回无题目时自动改用截屏，文本足够时直接按无障碍文本识别",
   "forced": false,
-  "sha256": "05c336cd67cc17dcf5e29445b6771f68ace3fa5319c37a98846c603631837d42",
-  "sig": "c57065e5e25940fba86db2293bc3f55c01a32b7a1db6a204cf68aeefe7f2edaf"
+  "sha256": "fab7082af52d706ccaa74f15d00e47a9ad2b75a924d5ac5da1bd0f94fd584f19",
+  "sig": "714c09af0956ccd6b3b2336b56f5ecc143e333f24bf63b142db30b43ea855820"
 }

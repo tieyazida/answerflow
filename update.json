@@ -1,8 +1,8 @@
 {
-  "version": "1.11.3",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.3/AnswerFlow.apk",
-  "notes": "恢复文本识别：不再在识别不到题目关键词或模型返回无题目时自动改用截屏，文本足够时直接按无障碍文本识别",
+  "version": "1.11.4",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.4/AnswerFlow.apk",
+  "notes": "增强文本识别：遍历全部无障碍窗口并记录超星事件日志，修复超星关闭 WebView 无障碍时读不到题干的问题（日志可见窗口文本长度）",
   "forced": false,
-  "sha256": "fab7082af52d706ccaa74f15d00e47a9ad2b75a924d5ac5da1bd0f94fd584f19",
-  "sig": "714c09af0956ccd6b3b2336b56f5ecc143e333f24bf63b142db30b43ea855820"
+  "sha256": "7be8c5d00454ca338d22d18f63831abda6a4eb97af886194297a6e7b232ee1d8",
+  "sig": "69f2601dc0632cc3f9e9e6be1c53dabe3b618f90c6bc10e89b66b41fc306fb30"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.15.2",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.2/AnswerFlow.apk",
-  "notes": "1. 网页答题增强：识别题型（单选/多选/判断/填空/简答/论述/计算/程序）、子题文本和输入框；2. 下一题按钮文本兜底",
+  "version": "1.15.3",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.3/AnswerFlow.apk",
+  "notes": "网页答题：增加题目/选项/题型提取日志，便于排查",
   "forced": false,
-  "sha256": "d13be9cce21c8d23c84e11de78a189ed29c4afa8681a33fa45f8b286624641a6",
-  "sig": "17f18416f7241159dbbc05ebacc87051aed9ccfa524a8904b402c76d39d1df95"
+  "sha256": "979287ff5096977d1738f0560dc2abac6a400df7df9b5f8423b1fd4aab21e499",
+  "sig": "42672add67a3f2e369dec7e720228c0ff8dff5503cbc22e3df51a705e5a060d3"
 }

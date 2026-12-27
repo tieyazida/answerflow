@@ -1,8 +1,8 @@
 {
-  "version": "1.11.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.0/AnswerFlow.apk",
-  "notes": "1. 修复有题目却显示“没有剩余题目”的问题；2. 没有剩余题目时不扣费；3. 管理员操作面板改为输入框直接修改 + 加号/减号弹窗确认；4. 总管理员余额显示为 API 剩余额度",
+  "version": "1.11.1",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.1/AnswerFlow.apk",
+  "notes": "1. 运行日志改为彩色显示（蓝色=搜索日志，绿色=输出答案，红色=失败）；2. 日志增加请求长度/模型/解析结果；3. 日志读取改为末尾 6000 字节",
   "forced": false,
-  "sha256": "5b8fb862aca8748ebe67b59eeaab36234983d1e4b42dbb8206189f96c10649de",
-  "sig": "42ebd83235ba8d1d45abf08a1d6ba83d43567d3e53679a982888c59b6f0cbc90"
+  "sha256": "d99b7c9ab31fab39edabb397387378e275d215610687ce218d31d03c2a401784",
+  "sig": "b03fa5b89be6d6ac32ca64f409d2432f84b7be9a65f50a7ad46512ebc447c748"
 }

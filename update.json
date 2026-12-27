@@ -1,8 +1,8 @@
 {
-  "version": "1.15.0",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.0/AnswerFlow.apk",
-  "notes": "1. 新增“网页答题”：内置浏览器打开学习通等考试页面，自动提取当前题目、调用服务器解题并自动点选/填入答案；2. 首页新增网页答题入口",
+  "version": "1.15.1",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.1/AnswerFlow.apk",
+  "notes": "1. 网页答题自动答题优化：自动循环识别→作答→下一题，使用整页文本兜底；2. 首页新增网页答题入口",
   "forced": false,
-  "sha256": "e877c90ae7e8a6781ddd2935d723d6c97abfb8ec9336a2bc99a2c54531c8fe58",
-  "sig": "89d76effdaae571f39adf5bb2b3d84b3ada3bacce76ed6c58d26bd07a7364e0f"
+  "sha256": "b4a32823c245d7140346c8a55fd7a331e06d2bb4b9523bfcd72cbb93e799690f",
+  "sig": "a8ba5be92ac6c776c553a7a781d3a35a9ea488102c93ad1cd1d688648945d455"
 }

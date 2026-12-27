@@ -1,8 +1,8 @@
 {
-  "version": "1.15.3",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.3/AnswerFlow.apk",
-  "notes": "网页答题：增加题目/选项/题型提取日志，便于排查",
+  "version": "1.15.4",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.4/AnswerFlow.apk",
+  "notes": "1. 更新下载时对每个镜像地址并行测速（每个最多 5 秒），自动选最快的线路；2. 更新接口同样按镜像速度选择线路；3. 修复更新包下载后偶发“安装包损坏”的问题。",
   "forced": false,
-  "sha256": "979287ff5096977d1738f0560dc2abac6a400df7df9b5f8423b1fd4aab21e499",
-  "sig": "42672add67a3f2e369dec7e720228c0ff8dff5503cbc22e3df51a705e5a060d3"
+  "sha256": "4155be3fe418b5cd27302edc9789a136df20d5448b16158a1e82e536c49e2942",
+  "sig": "1f3c4c5d3a41bcc345bcc6bc7279af36eda41dd767090498472d937fc3bcaafa"
 }

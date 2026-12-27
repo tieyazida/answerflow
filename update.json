@@ -1,8 +1,8 @@
 {
-  "version": "1.11.4",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.11.4/AnswerFlow.apk",
-  "notes": "增强文本识别：遍历全部无障碍窗口并记录超星事件日志，修复超星关闭 WebView 无障碍时读不到题干的问题（日志可见窗口文本长度）",
+  "version": "1.12.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.12.0/AnswerFlow.apk",
+  "notes": "1. 新增“网页答题”：内置浏览器打开学习通等考试页面，自动提取当前题目、调用服务器解题并自动点选/填入答案；2. 首页新增网页答题入口",
   "forced": false,
-  "sha256": "7be8c5d00454ca338d22d18f63831abda6a4eb97af886194297a6e7b232ee1d8",
-  "sig": "69f2601dc0632cc3f9e9e6be1c53dabe3b618f90c6bc10e89b66b41fc306fb30"
+  "sha256": "ccd1a400d2fb1315e1c56c6c7789029acd0ec6c40b8c6b192a4e9dcefe07301a",
+  "sig": "c1d5662d282dfaf27f514246c5372440b5a21560027a9b0380f87c776fad4a10"
 }

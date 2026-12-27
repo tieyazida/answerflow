@@ -1,8 +1,8 @@
 {
-  "version": "1.13.1",
-  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.13.1/AnswerFlow.apk",
-  "notes": "1. 抓包识别流程优化：首次使用依次申请悬浮窗权限、VPN 权限，并自动导出 CA 证书到 Download/AnswerFlow/ca.crt；2. 使用学习通等 App 时自动抓取网页请求并识别题目，答案通过悬浮窗和通知显示",
+  "version": "1.15.0",
+  "apkUrl": "https://github.com/tieyazida/answerflow/releases/download/v1.15.0/AnswerFlow.apk",
+  "notes": "1. 新增“网页答题”：内置浏览器打开学习通等考试页面，自动提取当前题目、调用服务器解题并自动点选/填入答案；2. 首页新增网页答题入口",
   "forced": false,
-  "sha256": "329118ad3144b32c8c25ade93c625e5c79471f9db307614d8aa53f8f79037469",
-  "sig": "b8555a03140d4badd961d8322a58dcebf398095a232890566ba1d1396e0a55eb"
+  "sha256": "e877c90ae7e8a6781ddd2935d723d6c97abfb8ec9336a2bc99a2c54531c8fe58",
+  "sig": "89d76effdaae571f39adf5bb2b3d84b3ada3bacce76ed6c58d26bd07a7364e0f"
 }
